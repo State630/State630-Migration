@@ -258,6 +258,24 @@ footer {
   }
 }
 
+.language-select {
+  width: auto;
+  background: var(--surface);
+  color: var(--gold);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  margin: 0 0 0 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .language-select {
+    margin: 10px 0 0;
+  }
+}
+
 </style>
 </head>
 
@@ -268,10 +286,24 @@ footer {
   <div>
     <a href="#about">Our State</a>
     <a href="#alliances">Alliances</a>
+
     <a href="#migration">Migration</a>
     <a href="#register">Join us</a>
+
+    <select id="languageSelect" class="language-select"
+            aria-label="Select language">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="tr">Türkçe</option>
+      <option value="vi">Tiếng Việt</option>
+      <option value="de">Deutsch</option>
+      <option value="ar">العربية</option>
+      <option value="pt">Português</option>
+    </select>
+
   </div>
 </nav>
+
 
 <header class="hero">
   <div class="eyebrow">
