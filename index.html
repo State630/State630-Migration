@@ -743,6 +743,12 @@ setInterval(updateCountdown, 1000);
 
 document.getElementById("registrationForm")
   .addEventListener("submit", function() {
+     const language = document.createElement("input");
+    language.type = "hidden";
+    language.name = "language";
+    language.value = document.getElementById("languageSelect").value;
+    this.appendChild(language);
+
     const button = this.querySelector("button");
     button.disabled = true;
     button.textContent = "Submitting...";
