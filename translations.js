@@ -1,0 +1,100 @@
+(() => {
+const rows = `Our State|Nuestro estado|Eyaletimiz|Bang của chúng tôi|Unser Staat|ولايتنا|Nosso estado
+Alliances|Alianzas|İttifaklar|Liên minh|Allianzen|التحالفات|Alianças
+Migration|Migración|Göç|Di cư|Migration|الهجرة|Migração
+Join us|Únete|Bize katıl|Tham gia|Mitmachen|انضم إلينا|Junta-te a nós
+Dark War Survival · Season 4|Dark War Survival · Temporada 4|Dark War Survival · Sezon 4|Dark War Survival · Mùa 4|Dark War Survival · Saison 4|Dark War Survival · الموسم 4|Dark War Survival · Temporada 4
+State 630|Estado 630|Eyalet 630|Bang 630|Staat 630|الولاية 630|Estado 630
+New season. New opportunities.|Nueva temporada. Nuevas oportunidades.|Yeni sezon. Yeni fırsatlar.|Mùa mới. Cơ hội mới.|Neue Saison. Neue Möglichkeiten.|موسم جديد. فرص جديدة.|Nova temporada. Novas oportunidades.
+A new chapter.|Un nuevo capítulo.|Yeni bir bölüm.|Một chương mới.|Ein neues Kapitel.|فصل جديد.|Um novo capítulo.
+11–21 January 2027|11–21 de enero de 2027|11–21 Ocak 2027|11–21 tháng 1 năm 2027|11.–21. Januar 2027|11–21 يناير 2027|11–21 de janeiro de 2027
+Migration group: States 617–632|Grupo de migración: estados 617–632|Göç grubu: 617–632. eyaletler|Nhóm di cư: bang 617–632|Migrationsgruppe: Staaten 617–632|مجموعة الهجرة: الولايات 617–632|Grupo de migração: estados 617–632
+Migration begins in|La migración comienza en|Göçün başlamasına|Di cư bắt đầu sau|Migration beginnt in|تبدأ الهجرة خلال|A migração começa em
+Migration ends in|La migración termina en|Göçün bitmesine|Di cư kết thúc sau|Migration endet in|تنتهي الهجرة خلال|A migração termina em
+Migration period has ended|La migración ha finalizado|Göç dönemi sona erdi|Thời gian di cư đã kết thúc|Migration beendet|انتهت فترة الهجرة|O período de migração terminou
+DAYS|DÍAS|GÜN|NGÀY|TAGE|أيام|DIAS
+HOURS|HORAS|SAAT|GIỜ|STUNDEN|ساعات|HORAS
+MINUTES|MINUTOS|DAKİKA|PHÚT|MINUTEN|دقائق|MINUTOS
+SECONDS|SEGUNDOS|SANİYE|GIÂY|SEKUNDEN|ثوانٍ|SEGUNDOS
+Register your interest|Registra tu interés|İlgini bildir|Đăng ký quan tâm|Interesse anmelden|سجّل اهتمامك|Regista o teu interesse
+Our community|Nuestra comunidad|Topluluğumuz|Cộng đồng của chúng tôi|Unsere Gemeinschaft|مجتمعنا|A nossa comunidade
+Welcome to State 630|Bienvenido al estado 630|630. eyalete hoş geldin|Chào mừng đến bang 630|Willkommen in Staat 630|مرحبًا بك في الولاية 630|Bem-vindo ao estado 630
+Looking for a new home for Season 4? State 630 is looking forward to welcoming new players and groups of friends.|¿Buscas un nuevo hogar para la temporada 4? El estado 630 espera recibir a nuevos jugadores y grupos de amigos.|4. sezon için yeni bir yuva mı arıyorsun? 630. eyalet yeni oyuncuları ve arkadaş gruplarını karşılamayı dört gözle bekliyor.|Bạn đang tìm mái nhà mới cho mùa 4? Bang 630 mong được chào đón người chơi mới và các nhóm bạn.|Suchst du ein neues Zuhause für Saison 4? Staat 630 freut sich auf neue Spieler und Freundesgruppen.|هل تبحث عن موطن جديد للموسم 4؟ تتطلع الولاية 630 إلى الترحيب بلاعبين جدد ومجموعات من الأصدقاء.|Procuras uma nova casa para a temporada 4? O estado 630 espera receber novos jogadores e grupos de amigos.
+We have active alliances, experienced players and plenty of opportunities to grow, compete and enjoy the game together.|Tenemos alianzas activas, jugadores experimentados y muchas oportunidades para crecer, competir y disfrutar juntos del juego.|Aktif ittifaklarımız, deneyimli oyuncularımız ve birlikte gelişmek, rekabet etmek ve eğlenmek için birçok fırsatımız var.|Chúng tôi có các liên minh năng động, người chơi giàu kinh nghiệm và nhiều cơ hội cùng phát triển, thi đấu và tận hưởng trò chơi.|Wir haben aktive Allianzen, erfahrene Spieler und viele Möglichkeiten, gemeinsam zu wachsen, zu kämpfen und Spaß zu haben.|لدينا تحالفات نشطة ولاعبون ذوو خبرة وفرص كثيرة للتطور والتنافس والاستمتاع باللعبة معًا.|Temos alianças ativas, jogadores experientes e muitas oportunidades para crescer, competir e desfrutar do jogo em conjunto.
+Community|Comunidad|Topluluk|Cộng đồng|Gemeinschaft|المجتمع|Comunidade
+Teamwork|Trabajo en equipo|Takım çalışması|Tinh thần đồng đội|Teamarbeit|العمل الجماعي|Trabalho em equipa
+Competition|Competición|Rekabet|Thi đấu|Wettbewerb|المنافسة|Competição
+Players from different parts of the world, brought together by a shared love of the game.|Jugadores de distintas partes del mundo unidos por su pasión por el juego.|Dünyanın farklı yerlerinden, oyun sevgisiyle bir araya gelen oyuncular.|Người chơi từ khắp thế giới cùng chung niềm đam mê trò chơi.|Spieler aus aller Welt, vereint durch die Freude am Spiel.|لاعبون من أنحاء العالم يجمعهم حب اللعبة.|Jogadores de várias partes do mundo unidos pela paixão pelo jogo.
+Share knowledge, support each other and grow together.|Comparte conocimientos, apoya a los demás y crece en equipo.|Bilgi paylaş, birbirine destek ol ve birlikte geliş.|Chia sẻ kiến thức, hỗ trợ nhau và cùng phát triển.|Wissen teilen, einander unterstützen und gemeinsam wachsen.|تبادل المعرفة وادعم الآخرين وتطوروا معًا.|Partilha conhecimentos, apoia os outros e cresce em conjunto.
+Take on new challenges and participate in alliance and cross-state events.|Acepta nuevos desafíos y participa en eventos de alianza y entre estados.|Yeni zorluklara meydan oku, ittifak ve eyaletler arası etkinliklere katıl.|Đón nhận thử thách mới và tham gia sự kiện liên minh và liên bang.|Stelle dich neuen Herausforderungen und nimm an Allianz- und staatenübergreifenden Events teil.|واجه تحديات جديدة وشارك في فعاليات التحالف وبين الولايات.|Aceita novos desafios e participa em eventos de aliança e entre estados.
+Find your team|Encuentra tu equipo|Takımını bul|Tìm đội của bạn|Finde dein Team|اعثر على فريقك|Encontra a tua equipa
+Meet our alliances|Conoce nuestras alianzas|İttifaklarımızla tanış|Gặp gỡ các liên minh|Unsere Allianzen|تعرّف على تحالفاتنا|Conhece as nossas alianças
+Find an alliance that suits your playstyle.|Encuentra una alianza que se adapte a tu estilo de juego.|Oyun tarzına uygun bir ittifak bul.|Tìm liên minh phù hợp với lối chơi của bạn.|Finde eine Allianz, die zu deinem Spielstil passt.|اعثر على تحالف يناسب أسلوب لعبك.|Encontra uma aliança que combine com o teu estilo de jogo.
+An active and competitive alliance with experienced players who enjoy teamwork, sharing knowledge and having fun together.|Una alianza activa y competitiva con jugadores experimentados que disfrutan del trabajo en equipo, compartir conocimientos y divertirse juntos.|Takım çalışmasını, bilgi paylaşımını ve birlikte eğlenmeyi seven deneyimli oyunculardan oluşan aktif ve rekabetçi bir ittifak.|Liên minh năng động và cạnh tranh với những người chơi giàu kinh nghiệm, yêu thích làm việc nhóm, chia sẻ kiến thức và vui chơi cùng nhau.|Eine aktive und wettbewerbsorientierte Allianz mit erfahrenen Spielern, die Teamarbeit, Wissensaustausch und gemeinsamen Spaß schätzen.|تحالف نشط وتنافسي يضم لاعبين ذوي خبرة يستمتعون بالعمل الجماعي وتبادل المعرفة والمرح معًا.|Uma aliança ativa e competitiva com jogadores experientes que gostam de trabalhar em equipa, partilhar conhecimentos e divertir-se juntos.
+International players · Active events · Friendly community|Jugadores internacionales · Eventos activos · Comunidad amigable|Uluslararası oyuncular · Aktif etkinlikler · Dost canlısı topluluk|Người chơi quốc tế · Sự kiện sôi động · Cộng đồng thân thiện|Internationale Spieler · Aktive Events · Freundliche Gemeinschaft|لاعبون دوليون · فعاليات نشطة · مجتمع ودود|Jogadores internacionais · Eventos ativos · Comunidade amigável
+Recruiter: Dannica|Reclutadora: Dannica|Üye alımı: Dannica|Tuyển thành viên: Dannica|Rekrutierung: Dannica|مسؤولة التجنيد: Dannica|Recrutadora: Dannica
+Alliance leader: Resident Evil|Líder de alianza: Resident Evil|İttifak lideri: Resident Evil|Thủ lĩnh liên minh: Resident Evil|Allianzleitung: Resident Evil|قائد التحالف: Resident Evil|Líder da aliança: Resident Evil
+Alliance profile coming soon.|Perfil de alianza próximamente.|İttifak profili yakında.|Hồ sơ liên minh sẽ sớm được cập nhật.|Allianzprofil folgt.|ملف التحالف قريبًا.|Perfil da aliança em breve.
+Interested in {name}|Me interesa {name}|{name} ile ilgileniyorum|Quan tâm đến {name}|Interesse an {name}|مهتم بـ {name}|Interesse em {name}
+Season 4|Temporada 4|Sezon 4|Mùa 4|Saison 4|الموسم 4|Temporada 4
+Migration information|Información de migración|Göç bilgileri|Thông tin di cư|Migrationsinformationen|معلومات الهجرة|Informações de migração
+Migration period|Período de migración|Göç dönemi|Thời gian di cư|Migrationszeitraum|فترة الهجرة|Período de migração
+Migration group|Grupo de migración|Göç grubu|Nhóm di cư|Migrationsgruppe|مجموعة الهجرة|Grupo de migração
+Migration slots|Cupos de migración|Göç kontenjanları|Suất di cư|Migrationsplätze|حصص الهجرة|Vagas de migração
+These are the announced migration quotas, not live remaining availability.|Estos son los cupos anunciados, no la disponibilidad restante en tiempo real.|Bunlar açıklanan göç kontenjanlarıdır, güncel kalan yer sayısı değildir.|Đây là số suất di cư đã công bố, không phải số suất còn lại theo thời gian thực.|Dies sind die angekündigten Kontingente, nicht die aktuell freien Plätze.|هذه حصص الهجرة المعلنة وليست الأماكن المتبقية حاليًا.|Estas são as vagas anunciadas, não a disponibilidade restante em tempo real.
+Preparation phase|Fase de preparación|Hazırlık aşaması|Giai đoạn chuẩn bị|Vorbereitungsphase|مرحلة التحضير|Fase de preparação
+11–17 January 2027|11–17 de enero de 2027|11–17 Ocak 2027|11–17 tháng 1 năm 2027|11.–17. Januar 2027|11–17 يناير 2027|11–17 de janeiro de 2027
+Check your Migration CP, migration identity and required passes in the game. Contact the destination state leadership to discuss your migration.|Comprueba tu CP de migración, identidad y pases necesarios en el juego. Contacta con los líderes del estado de destino para hablar sobre tu migración.|Oyunda göç CP değerini, göç kimliğini ve gerekli geçiş belgelerini kontrol et. Göçünü görüşmek için hedef eyalet yönetimiyle iletişime geç.|Kiểm tra CP di cư, danh tính di cư và vé cần thiết trong trò chơi. Liên hệ lãnh đạo bang đích để trao đổi về việc di cư.|Prüfe deine Migrations-CP, Migrationsidentität und benötigten Pässe im Spiel. Kontaktiere die Leitung des Zielstaats, um deine Migration zu besprechen.|تحقق من قوة الهجرة وهويتها والتصاريح المطلوبة في اللعبة. تواصل مع قيادة الولاية المستهدفة لمناقشة هجرتك.|Verifica o teu CP de migração, identidade e passes necessários no jogo. Contacta a liderança do estado de destino para discutir a tua migração.
+Your next chapter|Tu próximo capítulo|Yeni bölümün|Chương tiếp theo của bạn|Dein nächstes Kapitel|فصلك القادم|O teu próximo capítulo
+Find your new home|Encuentra tu nuevo hogar|Yeni yuvanı bul|Tìm mái nhà mới|Finde dein neues Zuhause|اعثر على موطنك الجديد|Encontra a tua nova casa
+Interested in joining State 630?|¿Te interesa unirte al estado 630?|630. eyalete katılmak ister misin?|Bạn muốn tham gia bang 630?|Möchtest du Staat 630 beitreten?|هل ترغب في الانضمام إلى الولاية 630؟|Queres juntar-te ao estado 630?
+We'd love to get to know you.|Nos encantaría conocerte.|Seni tanımak isteriz.|Chúng tôi rất muốn làm quen với bạn.|Wir würden dich gerne kennenlernen.|يسعدنا التعرف عليك.|Gostaríamos de te conhecer.
+Tell us a little about yourself so we can get in touch. Fields marked * are required.|Cuéntanos un poco sobre ti para que podamos contactarte. Los campos con * son obligatorios.|İletişime geçebilmemiz için bize kendinden bahset. * işaretli alanlar zorunludur.|Hãy giới thiệu đôi chút về bạn để chúng tôi có thể liên hệ. Các trường có dấu * là bắt buộc.|Erzähle uns etwas über dich, damit wir Kontakt aufnehmen können. Felder mit * sind Pflichtfelder.|أخبرنا قليلًا عن نفسك لنتواصل معك. الحقول المميزة بـ * إلزامية.|Conta-nos um pouco sobre ti para podermos contactar-te. Os campos com * são obrigatórios.
+Player Name *|Nombre del jugador *|Oyuncu adı *|Tên người chơi *|Spielername *|اسم اللاعب *|Nome do jogador *
+Your in-game name|Tu nombre en el juego|Oyun içi adın|Tên trong trò chơi|Dein Name im Spiel|اسمك في اللعبة|O teu nome no jogo
+Current State *|Estado actual *|Mevcut eyalet *|Bang hiện tại *|Aktueller Staat *|الولاية الحالية *|Estado atual *
+Select your state|Selecciona tu estado|Eyaletini seç|Chọn bang của bạn|Wähle deinen Staat|اختر ولايتك|Seleciona o teu estado
+State {name}|Estado {name}|Eyalet {name}|Bang {name}|Staat {name}|الولاية {name}|Estado {name}
+Watchtower Level *|Nivel de torre de vigilancia *|Gözetleme kulesi seviyesi *|Cấp tháp canh *|Wachturmstufe *|مستوى برج المراقبة *|Nível da torre de vigia *
+Your WT level|Tu nivel de torre|Kule seviyen|Cấp tháp canh của bạn|Deine Wachturmstufe|مستوى برجك|O teu nível de torre
+Preferred Alliance|Alianza preferida|Tercih edilen ittifak|Liên minh mong muốn|Bevorzugte Allianz|التحالف المفضل|Aliança preferida
+Not sure yet|Aún no lo sé|Henüz emin değilim|Chưa chắc chắn|Noch nicht sicher|لست متأكدًا بعد|Ainda não sei
+Other alliance|Otra alianza|Başka ittifak|Liên minh khác|Andere Allianz|تحالف آخر|Outra aliança
+Are you migrating alone or with friends?|¿Migras solo o con amigos?|Tek başına mı, arkadaşlarınla mı göç ediyorsun?|Bạn di cư một mình hay cùng bạn bè?|Migrierst du allein oder mit Freunden?|هل تهاجر وحدك أم مع الأصدقاء؟|Vais migrar sozinho ou com amigos?
+Select an option|Selecciona una opción|Bir seçenek seç|Chọn một phương án|Wähle eine Option|اختر خيارًا|Seleciona uma opção
+On my own|Por mi cuenta|Tek başıma|Một mình|Allein|بمفردي|Sozinho
+With friends|Con amigos|Arkadaşlarımla|Cùng bạn bè|Mit Freunden|مع الأصدقاء|Com amigos
+Discord Username (optional)|Usuario de Discord (opcional)|Discord kullanıcı adı (isteğe bağlı)|Tên Discord (không bắt buộc)|Discord-Benutzername (optional)|اسم مستخدم Discord (اختياري)|Nome de utilizador Discord (opcional)
+Your Discord username|Tu usuario de Discord|Discord kullanıcı adın|Tên Discord của bạn|Dein Discord-Benutzername|اسم مستخدم Discord الخاص بك|O teu nome de utilizador Discord
+Anything else you'd like to share?|¿Algo más que quieras compartir?|Paylaşmak istediğin başka bir şey var mı?|Bạn muốn chia sẻ thêm điều gì không?|Möchtest du noch etwas mitteilen?|هل ترغب في مشاركة شيء آخر؟|Mais alguma coisa que queiras partilhar?
+Questions, comments or anything you'd like us to know...|Preguntas, comentarios o lo que quieras contarnos...|Sorular, yorumlar veya bilmemizi istediğin şeyler...|Câu hỏi, nhận xét hoặc điều bạn muốn chúng tôi biết...|Fragen, Kommentare oder alles, was wir wissen sollten...|أسئلة أو تعليقات أو أي شيء تود إخبارنا به...|Perguntas, comentários ou algo que queiras contar-nos...
+Your details will be used by the State 630 recruitment team to contact you about migration. Please do not include passwords or sensitive personal information.|El equipo de reclutamiento del estado 630 utilizará tus datos para contactarte sobre la migración. No incluyas contraseñas ni información personal sensible.|Bilgilerin 630. eyaletin üye alım ekibi tarafından göç konusunda seninle iletişime geçmek için kullanılacaktır. Şifre veya hassas kişisel bilgi paylaşma.|Đội tuyển thành viên bang 630 sẽ dùng thông tin của bạn để liên hệ về việc di cư. Không cung cấp mật khẩu hoặc thông tin cá nhân nhạy cảm.|Das Rekrutierungsteam von Staat 630 nutzt deine Angaben zur Kontaktaufnahme bezüglich der Migration. Bitte gib keine Passwörter oder sensiblen persönlichen Daten an.|سيستخدم فريق التجنيد في الولاية 630 بياناتك للتواصل بشأن الهجرة. لا تدرج كلمات المرور أو المعلومات الشخصية الحساسة.|A equipa de recrutamento do estado 630 utilizará os teus dados para te contactar sobre a migração. Não incluas palavras-passe nem informações pessoais sensíveis.
+No commitment required. Just the beginning of a conversation. Registration does not guarantee a migration slot.|Sin compromiso. Solo el comienzo de una conversación. El registro no garantiza un cupo de migración.|Taahhüt gerekmez. Sadece bir sohbetin başlangıcı. Kayıt göç kontenjanını garanti etmez.|Không cần cam kết. Chỉ là khởi đầu của cuộc trò chuyện. Đăng ký không đảm bảo suất di cư.|Unverbindlich. Nur der Anfang eines Gesprächs. Die Anmeldung garantiert keinen Migrationsplatz.|لا التزام مطلوب. مجرد بداية محادثة. التسجيل لا يضمن حصة للهجرة.|Sem compromisso. Apenas o início de uma conversa. O registo não garante uma vaga de migração.
+Be part of our story.|Sé parte de nuestra historia.|Hikâyemizin bir parçası ol.|Hãy là một phần câu chuyện của chúng tôi.|Werde Teil unserer Geschichte.|كن جزءًا من قصتنا.|Faz parte da nossa história.
+Come and meet us in World Chat or contact Raven in State 630.|Ven a conocernos en el chat mundial o contacta con Raven en el estado 630.|Dünya sohbetinde bizimle tanış veya 630. eyalette Raven ile iletişime geç.|Hãy gặp chúng tôi trong chat thế giới hoặc liên hệ Raven tại bang 630.|Triff uns im Weltchat oder kontaktiere Raven in Staat 630.|تعرف علينا في الدردشة العالمية أو تواصل مع Raven في الولاية 630.|Vem conhecer-nos no chat mundial ou contacta Raven no estado 630.
+See you in 630!|¡Nos vemos en 630!|630'da görüşürüz!|Hẹn gặp tại 630!|Bis bald in 630!|نراك في 630!|Até breve em 630!
+New season. New opportunities. A new chapter.|Nueva temporada. Nuevas oportunidades. Un nuevo capítulo.|Yeni sezon. Yeni fırsatlar. Yeni bir bölüm.|Mùa mới. Cơ hội mới. Một chương mới.|Neue Saison. Neue Möglichkeiten. Ein neues Kapitel.|موسم جديد. فرص جديدة. فصل جديد.|Nova temporada. Novas oportunidades. Um novo capítulo.
+Unofficial player community website.|Web no oficial de la comunidad de jugadores.|Resmî olmayan oyuncu topluluğu sitesi.|Trang web cộng đồng người chơi không chính thức.|Inoffizielle Website der Spielergemeinschaft.|موقع غير رسمي لمجتمع اللاعبين.|Site não oficial da comunidade de jogadores.
+Submitting...|Enviando...|Gönderiliyor...|Đang gửi...|Wird gesendet...|جارٍ الإرسال...|A enviar...`;
+const langs=['en','es','tr','vi','de','ar','pt'];
+const dict=new Map(rows.split('\n').map(r=>{const a=r.split('|');return [a[0],a]}));
+const norm=s=>s.trim().replace(/\s+/g,' ');
+const select=document.getElementById('languageSelect');
+if(!select)return;
+let lang='en';
+try{lang=localStorage.getItem('state630Language')||'en'}catch(e){}
+if(!langs.includes(lang))lang='en';
+function translate(s){let key=norm(s),name='';const match=key.match(/^(Interested in) (ENO|STRK|PHD\.|PIR|LEOI)$/)||key.match(/^(State) (\d+)$/);if(match&&!dict.has(key)){key=match[1]+' {name}';name=match[2]}const row=dict.get(key);return row?(row[langs.indexOf(lang)]||row[0]).replace('{name}',name):s;}
+const nodes=[];const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=walker.nextNode()){if(n.parentElement.closest('script,style,#languageSelect,#countdownLabel,button[type=submit]'))continue;if(n.nodeValue.trim())nodes.push([n,n.nodeValue]);}
+const placeholders=[...document.querySelectorAll('[placeholder]')].map(e=>[e,e.placeholder]);
+const button=document.querySelector('#registrationForm button[type=submit]');
+const label=document.getElementById('countdownLabel');
+function dynamic(){const now=Date.now();label.textContent=translate(now>=Date.parse('2027-01-22T00:00:00Z')?'Migration period has ended':now>=Date.parse('2027-01-11T00:00:00Z')?'Migration ends in':'Migration begins in');button.textContent=translate(button.disabled?'Submitting...':'Register your interest');}
+function apply(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';select.value=lang;nodes.forEach(([n,s])=>{n.nodeValue=lang==='en'?s:translate(s)});placeholders.forEach(([e,s])=>e.placeholder=translate(s));dynamic();try{localStorage.setItem('state630Language',lang)}catch(e){}}
+select.addEventListener('change',()=>{lang=select.value;apply()});
+// The original countdown writes its label every second; translate after it runs.
+new MutationObserver(()=>{const now=Date.now();const t=translate(now>=Date.parse('2027-01-22T00:00:00Z')?'Migration period has ended':now>=Date.parse('2027-01-11T00:00:00Z')?'Migration ends in':'Migration begins in');if(label.textContent!==t)label.textContent=t;}).observe(label,{childList:true,characterData:true,subtree:true});
+document.getElementById('registrationForm').addEventListener('submit',dynamic);
+apply();
+})();
