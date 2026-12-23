@@ -228,6 +228,36 @@ footer {
   .slots { grid-template-columns: 1fr 1fr; }
   .form-grid { grid-template-columns: 1fr; }
 }
+  
+#alliances .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.alliance-logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 18px;
+  border-radius: 6px;
+}
+
+#alliances .card .btn {
+  margin-top: auto;
+}
+
+#alliances .grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+@media (max-width: 600px) {
+  #alliances .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 </head>
 
@@ -327,6 +357,7 @@ footer {
   </div>
 </section>
 
+
 <section id="alliances">
   <div class="eyebrow">Find your team</div>
   <h2>Meet our alliances</h2>
@@ -336,24 +367,24 @@ footer {
   </p>
 
   <div class="grid">
+
     <article class="card">
-      <div class="eyebrow">State 630</div>
+      <img src="eno.png" alt="ENO emblem" class="alliance-logo">
       <h3>ENO</h3>
 
       <p>
-        An active and competitive alliance
-        with experienced players who enjoy
-        teamwork, sharing knowledge and
-        having fun together.
+        An active and competitive alliance with experienced
+        players who enjoy teamwork, sharing knowledge
+        and having fun together.
       </p>
 
       <p class="small muted">
-        International players · Active events
-        · Friendly community
+        International players · Active events · Friendly community
       </p>
 
       <p class="small">
-        In-game contacts: Raven and Resident Evil
+        Recruiter: Dannica<br>
+        Alliance leader: Resident Evil
       </p>
 
       <a class="btn" href="#register"
@@ -361,11 +392,67 @@ footer {
         Interested in ENO
       </a>
     </article>
-  </div>
 
-  <p class="muted small">
-    More alliance profiles coming soon.
-  </p>
+    <article class="card">
+      <img src="strk.png" alt="STRK emblem" class="alliance-logo">
+      <h3>STRK</h3>
+      <p>The Streakers</p>
+
+      <p class="small muted">
+        Alliance profile coming soon.
+      </p>
+
+      <a class="btn" href="#register"
+         onclick="document.getElementById('alliance').value='STRK'">
+        Interested in STRK
+      </a>
+    </article>
+
+    <article class="card">
+      <img src="phd.png" alt="PHD emblem" class="alliance-logo">
+      <h3>PHD.</h3>
+      <p>Phoenix Dragons</p>
+
+      <p class="small muted">
+        Alliance profile coming soon.
+      </p>
+
+      <a class="btn" href="#register"
+         onclick="document.getElementById('alliance').value='PHD.'">
+        Interested in PHD.
+      </a>
+    </article>
+
+    <article class="card">
+      <img src="pir.png" alt="PIR emblem" class="alliance-logo">
+      <h3>PIR</h3>
+      <p>PIRATES</p>
+
+      <p class="small muted">
+        Alliance profile coming soon.
+      </p>
+
+      <a class="btn" href="#register"
+         onclick="document.getElementById('alliance').value='PIR'">
+        Interested in PIR
+      </a>
+    </article>
+
+    <article class="card">
+      <img src="leoi.png" alt="LEOI emblem" class="alliance-logo">
+      <h3>LEOI</h3>
+
+      <p class="small muted">
+        Alliance profile coming soon.
+      </p>
+
+      <a class="btn" href="#register"
+         onclick="document.getElementById('alliance').value='LEOI'">
+        Interested in LEOI
+      </a>
+    </article>
+
+  </div>
 </section>
 
 <section id="migration">
@@ -482,14 +569,17 @@ footer {
           <label for="alliance">
             Preferred Alliance
           </label>
-          <select id="alliance"
-                  name="preferredAlliance">
-            <option value="Not sure yet">
-              Not sure yet
-            </option>
-            <option value="ENO">ENO</option>
-            <option value="Other">Other alliance</option>
-          </select>
+         
+<select id="alliance" name="preferredAlliance">
+  <option value="Not sure yet">Not sure yet</option>
+  <option value="ENO">ENO</option>
+  <option value="STRK">STRK – The Streakers</option>
+  <option value="PHD.">PHD. – Phoenix Dragons</option>
+  <option value="PIR">PIR – PIRATES</option>
+  <option value="LEOI">LEOI</option>
+  <option value="Other">Other alliance</option>
+</select>
+
         </div>
 
         <div class="full">
