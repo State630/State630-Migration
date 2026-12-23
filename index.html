@@ -4,134 +4,298 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>State 630 | Season 4 Migration</title>
+<title>State 630 | A New Chapter</title>
 <style>
+:root {
+  --bg: #141716;
+  --surface: #1d211f;
+  --gold: #dec9a3;
+  --text: #eeeae3;
+  --muted: #b5b7b0;
+  --border: #49463c;
+}
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background: #101416;
-  color: #e8e5dd;
+  background: var(--bg);
+  color: var(--text);
   font-family: Arial, sans-serif;
   line-height: 1.7;
 }
 nav {
-  background: #171c20;
-  padding: 18px;
-  text-align: center;
-  border-bottom: 1px solid #80683e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 5%;
+  border-bottom: 1px solid var(--border);
+}
+.brand {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 23px;
 }
 nav a {
-  color: #d9bc83;
-  margin: 8px;
+  color: var(--muted);
   text-decoration: none;
   font-size: 13px;
+  margin-left: 15px;
 }
 .hero {
-  padding: 85px 20px;
   text-align: center;
+  padding: 80px 20px 55px;
   background: radial-gradient(
-    ellipse at top, #51432e, #101416 75%
+    ellipse at top, #39382e, #141716 75%
   );
-  border-bottom: 1px solid #80683e;
 }
 .eyebrow {
-  letter-spacing: 4px;
-  color: #d9bc83;
-  font-size: 12px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  color: var(--gold);
 }
 h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(55px, 12vw, 100px);
-  color: #e7c78e;
+  font-size: clamp(54px, 10vw, 100px);
   line-height: 1.1;
-  margin: 20px 0;
+  margin: 22px 0;
 }
 h2 {
-  font-family: Georgia, serif;
-  color: #e7c78e;
-  font-size: 30px;
+  font-size: clamp(27px, 5vw, 38px);
+  margin: 12px 0;
 }
-h3 { color: #e7c78e; }
+h3 { font-size: 23px; }
 .tagline {
-  font-size: 21px;
   font-family: Georgia, serif;
+  font-size: clamp(19px, 4vw, 27px);
 }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
 .btn {
   display: inline-block;
-  background: #d9bc83;
-  color: #101416;
-  padding: 13px 26px;
-  text-decoration: none;
-  border-radius: 4px;
+  background: var(--gold);
+  color: #25251f;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 7px;
+  font-size: 15px;
   font-weight: bold;
-  margin-top: 20px;
+  text-decoration: none;
+  cursor: pointer;
 }
+.btn:hover { background: #eee0c6; }
 section {
-  max-width: 1000px;
+  max-width: 1050px;
   margin: auto;
-  padding: 45px 22px;
+  padding: 42px 22px;
 }
+.center { text-align: center; }
 .grid {
   display: grid;
   grid-template-columns:
-    repeat(auto-fit, minmax(150px, 1fr));
-  gap: 15px;
+    repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 25px;
 }
 .card {
-  background: #1b2227;
-  border: 1px solid #544a38;
-  border-radius: 8px;
-  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
 }
-.number {
-  font-size: 38px;
-  color: #e7c78e;
-  font-weight: bold;
+.card h3 { margin-top: 0; }
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  max-width: 480px;
+  margin: 25px auto;
 }
-.center { text-align: center; }
-.muted { color: #aeb5b9; }
+.time {
+  background: #ffffff06;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px 5px;
+}
+.time strong {
+  display: block;
+  font-size: clamp(22px, 5vw, 34px);
+  color: var(--gold);
+  font-weight: normal;
+}
+.time span {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 25px 0;
+}
+.slot {
+  padding: 18px 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: center;
+}
+.slot strong {
+  display: block;
+  font-size: 35px;
+  font-weight: normal;
+}
+.slot span { font-size: 13px; }
+.date-card {
+  text-align: center;
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-top: 25px;
+}
+.date-card strong {
+  display: block;
+  color: var(--gold);
+  font-size: 25px;
+}
+.form-card {
+  max-width: 700px;
+  margin: 25px auto;
+  padding: clamp(20px, 5vw, 38px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+label {
+  display: block;
+  color: var(--gold);
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+input, select, textarea {
+  width: 100%;
+  background: #141716;
+  color: var(--text);
+  border: 1px solid #55574e;
+  border-radius: 7px;
+  padding: 13px;
+  font-family: inherit;
+  font-size: 16px;
+  margin-bottom: 19px;
+}
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+textarea { resize: vertical; }
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 18px;
+}
+.full { grid-column: 1 / -1; }
+form .btn { width: 100%; }
 footer {
   text-align: center;
-  border-top: 1px solid #544a38;
   padding: 35px 20px;
-  color: #d9bc83;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+.divider {
+  width: 65px;
+  height: 1px;
+  background: var(--gold);
+  margin: 24px auto;
+}
+@media (max-width: 600px) {
+  nav { justify-content: center; }
+  nav a { margin: 0 7px; }
+  .hero { padding: 55px 18px 35px; }
+  section { padding: 30px 18px; }
+  .slots { grid-template-columns: 1fr 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
+
 <body>
 
 <nav>
-  <a href="#about">OUR STATE</a>
-  <a href="#alliances">ALLIANCES</a>
-  <a href="#migration">MIGRATION</a>
-  <a href="#contact">CONTACT</a>
+  <div class="brand">State 630</div>
+  <div>
+    <a href="#about">Our State</a>
+    <a href="#alliances">Alliances</a>
+    <a href="#migration">Migration</a>
+    <a href="#register">Join us</a>
+  </div>
 </nav>
 
 <header class="hero">
   <div class="eyebrow">
-    DARK WAR SURVIVAL · SEASON 4
+    Dark War Survival · Season 4
   </div>
-  <h1>STATE 630</h1>
+
+  <h1>State 630</h1>
+
   <p class="tagline">
     New season. New opportunities.<br>
     A new chapter.
   </p>
+
+  <div class="divider"></div>
+
   <p>11–21 January 2027</p>
-  <p class="muted">Migration group: 617–632</p>
-  <a class="btn" href="#migration">
-    Find your new home
+  <p class="muted small">
+    Migration group: States 617–632
+  </p>
+
+  <div id="countdownLabel" class="eyebrow">
+    Migration begins in
+  </div>
+
+  <div class="countdown">
+    <div class="time">
+      <strong id="days">00</strong>
+      <span>DAYS</span>
+    </div>
+    <div class="time">
+      <strong id="hours">00</strong>
+      <span>HOURS</span>
+    </div>
+    <div class="time">
+      <strong id="minutes">00</strong>
+      <span>MINUTES</span>
+    </div>
+    <div class="time">
+      <strong id="seconds">00</strong>
+      <span>SECONDS</span>
+    </div>
+  </div>
+
+  <a class="btn" href="#register">
+    Register your interest
   </a>
 </header>
 
 <section id="about">
+  <div class="eyebrow">Our community</div>
   <h2>Welcome to State 630</h2>
+
   <p>
     Looking for a new home for Season 4?
     State 630 is looking forward to welcoming
     new players and groups of friends.
   </p>
-  <p>
+
+  <p class="muted">
     We have active alliances, experienced players
     and plenty of opportunities to grow, compete
     and enjoy the game together.
@@ -140,118 +304,323 @@ footer {
   <div class="grid">
     <div class="card">
       <h3>Community</h3>
-      Players from around the world,
-      sharing knowledge and experiences.
+      Players from different parts of the world,
+      brought together by a shared love of the game.
     </div>
+
     <div class="card">
       <h3>Teamwork</h3>
-      Grow together, support each other
-      and take on new challenges.
+      Share knowledge, support each other
+      and grow together.
     </div>
+
     <div class="card">
       <h3>Competition</h3>
-      Active participation in alliance
-      and cross-state events.
+      Take on new challenges and participate
+      in alliance and cross-state events.
     </div>
   </div>
 </section>
 
 <section id="alliances">
+  <div class="eyebrow">Find your team</div>
   <h2>Meet our alliances</h2>
-  <p>
-    Find an alliance that suits your
-    playstyle and ambitions.
-  </p>
-
-  <div class="card">
-    <h3>ENO</h3>
-    <p>
-      An active and competitive alliance
-      with experienced players who enjoy
-      teamwork, sharing knowledge and
-      having fun together.
-    </p>
-    <p>
-      Contact: Raven or Resident Evil
-      in State 630.
-    </p>
-  </div>
 
   <p class="muted">
+    Find an alliance that suits your playstyle.
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <div class="eyebrow">State 630</div>
+      <h3>ENO</h3>
+
+      <p>
+        An active and competitive alliance
+        with experienced players who enjoy
+        teamwork, sharing knowledge and
+        having fun together.
+      </p>
+
+      <p class="small muted">
+        International players · Active events
+        · Friendly community
+      </p>
+
+      <p class="small">
+        In-game contacts: Raven and Resident Evil
+      </p>
+
+      <a class="btn" href="#register"
+         onclick="document.getElementById('alliance').value='ENO'">
+        Interested in ENO
+      </a>
+    </article>
+  </div>
+
+  <p class="muted small">
     More alliance profiles coming soon.
   </p>
 </section>
 
 <section id="migration">
-  <h2>Season 4 Migration</h2>
+  <div class="eyebrow">Season 4</div>
+  <h2>Migration information</h2>
 
-  <div class="grid">
-    <div class="card center">
-      <div class="number">617–632</div>
-      Migration group
+  <div class="date-card">
+    <strong>11–21 January 2027</strong>
+    <span class="muted">Migration period</span>
+    <div class="divider"></div>
+    <strong>617–632</strong>
+    <span class="muted">Migration group</span>
+  </div>
+
+  <h3>Migration slots</h3>
+
+  <div class="slots">
+    <div class="slot">
+      <strong style="color:#db9292">1</strong>
+      <span>Commander</span>
     </div>
-    <div class="card center">
-      <div class="number">11–21</div>
-      January 2027
+
+    <div class="slot">
+      <strong style="color:#dfb080">1</strong>
+      <span>Elite</span>
+    </div>
+
+    <div class="slot">
+      <strong style="color:#bba3d9">5</strong>
+      <span>Advanced</span>
+    </div>
+
+    <div class="slot">
+      <strong style="color:#93b8d7">30</strong>
+      <span>Backbone</span>
     </div>
   </div>
 
-  <h2>Migration slots</h2>
-  <div class="grid">
-    <div class="card center">
-      <div class="number" style="color:#ef6666">1</div>
-      Commander
-    </div>
-    <div class="card center">
-      <div class="number" style="color:#efa64d">1</div>
-      Elite
-    </div>
-    <div class="card center">
-      <div class="number" style="color:#ba8af5">5</div>
-      Advanced
-    </div>
-    <div class="card center">
-      <div class="number" style="color:#76b9ef">30</div>
-      Backbone
-    </div>
-  </div>
-
-  <p class="muted">
+  <p class="small muted">
     These are the announced migration quotas,
     not live remaining availability.
-    Check your migration identity and pass
-    requirements during the preparation phase.
   </p>
 
-  <h3>Preparation phase: 11–17 January</h3>
-  <p>
-    Check your Migration CP, migration identity
-    and required passes. Contact the destination
-    state leadership to discuss your migration.
-  </p>
+  <div class="card">
+    <h3>Preparation phase</h3>
+    <p>11–17 January 2027</p>
+    <p class="muted">
+      Check your Migration CP, migration identity
+      and required passes in the game.
+      Contact the destination state leadership
+      to discuss your migration.
+    </p>
+  </div>
 </section>
 
-<section id="contact" class="center">
-  <h2>Be part of our story</h2>
-  <p>
-    Whether you are migrating on your own
-    or with friends, we would love to hear from you.
-  </p>
-  <p>
+<section id="register">
+  <div class="center">
+    <div class="eyebrow">Your next chapter</div>
+    <h2>Find your new home</h2>
+    <p class="muted">
+      Interested in joining State 630?<br>
+      We'd love to get to know you.
+    </p>
+  </div>
+
+  <div class="form-card">
+    <h3 style="margin-top:0">
+      Register your interest
+    </h3>
+
+    <p class="small muted">
+      Tell us a little about yourself so we can
+      get in touch. Fields marked * are required.
+    </p>
+
+    <form
+      id="registrationForm"
+      method="POST"
+      action="https://script.google.com/macros/s/AKfycbw4Bi4TwCZ2Si6uxOFsx4fxO0IiAtMXlu-oBNIjgEu2fyBnzMwl8tAoKIQPBw9RN7z3rg/exec">
+
+      <div class="form-grid">
+
+        <div class="full">
+          <label for="playerName">Player Name *</label>
+          <input id="playerName"
+                 name="playerName"
+                 placeholder="Your in-game name"
+                 maxlength="100" required>
+        </div>
+
+        <div>
+          <label for="currentState">
+            Current State *
+          </label>
+          <select id="currentState"
+                  name="currentState" required>
+            <option value="">Select your state</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="watchtowerLevel">
+            Watchtower Level *
+          </label>
+          <input type="number"
+                 id="watchtowerLevel"
+                 name="watchtowerLevel"
+                 min="1" step="1"
+                 placeholder="Your WT level"
+                 required>
+        </div>
+
+        <div class="full">
+          <label for="alliance">
+            Preferred Alliance
+          </label>
+          <select id="alliance"
+                  name="preferredAlliance">
+            <option value="Not sure yet">
+              Not sure yet
+            </option>
+            <option value="ENO">ENO</option>
+            <option value="Other">Other alliance</option>
+          </select>
+        </div>
+
+        <div class="full">
+          <label for="migratingWith">
+            Are you migrating alone or with friends?
+          </label>
+          <select id="migratingWith"
+                  name="migratingWith">
+            <option value="">Select an option</option>
+            <option value="On my own">On my own</option>
+            <option value="With friends">With friends</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="full">
+          <label for="discordUsername">
+            Discord Username (optional)
+          </label>
+          <input id="discordUsername"
+                 name="discordUsername"
+                 maxlength="100"
+                 placeholder="Your Discord username">
+        </div>
+
+        <div class="full">
+          <label for="comments">
+            Anything else you'd like to share?
+          </label>
+          <textarea id="comments"
+                    name="comments"
+                    rows="4"
+                    maxlength="1000"
+                    placeholder="Questions, comments or anything you'd like us to know..."></textarea>
+        </div>
+      </div>
+
+      <p class="small muted">
+        Your details will be used by the State 630
+        recruitment team to contact you about
+        migration. Please do not include passwords
+        or sensitive personal information.
+      </p>
+
+      <button class="btn" type="submit">
+        Register your interest
+      </button>
+
+      <p class="small muted center">
+        No commitment required. Just the beginning
+        of a conversation.
+        Registration does not guarantee a migration slot.
+      </p>
+
+    </form>
+  </div>
+</section>
+
+<section class="center">
+  <div class="divider"></div>
+  <h2>Be part of our story.</h2>
+  <p class="muted">
     Come and meet us in World Chat
     or contact Raven in State 630.
   </p>
-  <h2>See you in 630!</h2>
+  <h3>See you in 630!</h3>
 </section>
 
 <footer>
   STATE 630 · DARK WAR SURVIVAL
-  <br>
-  New season. New opportunities. A new chapter.
-  <br><br>
-  <small>Unofficial player community website.</small>
+  <p>New season. New opportunities. A new chapter.</p>
+  Unofficial player community website.
 </footer>
+
+<script>
+const stateSelect = document.getElementById("currentState");
+
+for (let state = 617; state <= 632; state++) {
+  if (state === 630) continue;
+  const option = document.createElement("option");
+  option.value = state;
+  option.textContent = "State " + state;
+  stateSelect.appendChild(option);
+}
+
+const migrationStart = new Date(
+  "2027-01-11T00:00:00Z"
+).getTime();
+
+const migrationEnd = new Date(
+  "2027-01-22T00:00:00Z"
+).getTime();
+
+function updateCountdown() {
+  const now = Date.now();
+  const label = document.getElementById("countdownLabel");
+
+  let target = migrationStart;
+
+  if (now >= migrationEnd) {
+    label.textContent = "Migration period has ended";
+    document.querySelector(".countdown").hidden = true;
+    document.querySelector(".countdown").style.display = "none";
+    return;
+  }
+
+  if (now >= migrationStart) {
+    label.textContent = "Migration ends in";
+    target = migrationEnd;
+  }
+
+  const remaining = Math.max(0, target - now);
+
+  const values = {
+    days: Math.floor(remaining / 86400000),
+    hours: Math.floor(remaining / 3600000) % 24,
+    minutes: Math.floor(remaining / 60000) % 60,
+    seconds: Math.floor(remaining / 1000) % 60
+  };
+
+  Object.entries(values).forEach(([id, value]) => {
+    document.getElementById(id).textContent =
+      String(value).padStart(2, "0");
+  });
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+document.getElementById("registrationForm")
+  .addEventListener("submit", function() {
+    const button = this.querySelector("button");
+    button.disabled = true;
+    button.textContent = "Submitting...";
+  });
+</script>
 
 </body>
 </html>
-
